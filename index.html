@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF =8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO list app</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: beige;
+            display: flex;
+            justify-content: center;
+            margin-top: 60px;
+        }
+
+        .app {
+            padding: 20px;
+            background-color: white;
+            width: 320px;
+            border-radius: 14px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 14px;
+        }
+
+        #input {
+            background-color: rgb(255, 255, 255);
+            width: 75%;
+            padding: 8px;
+            border-color: grey;
+        }
+
+        button {
+            padding: 8px 10px;
+            background-color: rgb(239, 239, 239);
+            cursor: pointer;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            padding: 8px;
+            background-color: aliceblue;
+            display: flex;
+            justify-content: space-between;
+            border-radius: 4px;
+        }
+
+        .del {
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app">
+        <h2>TODO List</h2>
+        <input type="text" id="input" placeholder="Enter the task">
+        <button onclick="addTask()">Add</button>
+        <ul id="todoList"></ul>
+    </div>
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>
